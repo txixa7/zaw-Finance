@@ -19,7 +19,7 @@ android.accept_sdk_license = True
 
 # The current v1.3 backup code writes to /storage/emulated/0/Download.
 # Storage access on recent Android versions may require a separate SAF/MediaStore
-# implementation; verify Backup/Restore on the APK before relying on it.
+# implementation; verify Backup/Restore on the APK before relying on it.android.accept_sdk_license = True
 android.permissions = READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE
 
 [buildozer]
